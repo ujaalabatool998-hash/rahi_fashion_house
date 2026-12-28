@@ -9,7 +9,7 @@ Original file is located at
 
 import streamlit as st
 Questions = ["🛍️Apki shop kahan hai or kis time open or close hoti hai?","👚👶 Apki shop me kids aur ladies ke liye kaun kaun si variety available hai?", "🤑Apke kapron or aur sweaters ki price range kia hai?", "😳Agar size fit na aye to aapki exchange aur return policy hai?", "✨Kya aapke pass winter season ke liye har week new collection aata hai?"]
-Answers =  ["😊Hamari shop Hospital road Zafar hotel k samneSohail afzal maket k ander Rahi garments hai", "Hamare pass kids ki sari variety hai or ladies k sweaters👕 hain", "👌🛍️Hamare pass kids ke sweaters ki price range 1000 se 4000 tk hai aur ladies sweaters 2000 se le kr 8000 tk hain", "Wese to exchange krte hain hum 😊 aur return ka ye hai k agar hamare pass size available na ho to to payment return karni parti hai💁‍♂️", "Depend on season🤔 kabhi week ke baad  ly ate hn or kabhi two weeks me hamara collection bohut cha hota hai"]
+Answers =  ["😊Hamari shop Hospital road Zafar hotel k samne Sohail afzal maket k ander Rahi garments hai", "Hamare pass kids ki sari variety hai or ladies k sweaters👕 hain", "👌🛍️Hamare pass kids ke sweaters ki price range 1000 se 4000 tk hai aur ladies sweaters 2000 se le kr 8000 tk hain", "Wese to exchange krte hain hum 😊 aur return ka ye hai k agar hamare pass size available na ho to to payment return karni parti hai💁‍♂️", "Depend on season🤔 kabhi week ke baad  ly ate hn or kabhi two weeks me hamara collection bohut acha hota hai"]
 def bot_chalao():
     st.write("What is your Question number:")
     st.write(Questions)

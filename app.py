@@ -18,4 +18,4 @@ def bot_chalao():
     st.write(Answers[index])
 bot_chalao()
 
-!pip install streamlit
+
